@@ -1,13 +1,6 @@
 # Column Customization in Blazor TreeGrid
 
-This sample explains how to customize column headers and data in the Syncfusion Blazor TreeGrid component (Blazor WebAssembly, .NET 10) using the template option.
-
-**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/tree-grid/getting-started
-
-**Online examples**:
-
-* https://blazor.syncfusion.com/demos/tree-grid/column-template?theme=fluent2
-* https://blazor.syncfusion.com/demos/tree-grid/header-template?theme=fluent2
+This sample explains how to customize column headers and data in the Syncfusion [Blazor TreeGrid](https://www.syncfusion.com/blazor-components/blazor-tree-grid) component (Blazor WebAssembly, .NET 10) using the template option.
 
 ## Features
 
@@ -24,41 +17,51 @@ This sample explains how to customize column headers and data in the Syncfusion 
 
 ## Prerequisites
 
-* [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
-* Visual Studio 2026 / Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2026**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the project file:
+* Checkout this project to a location in your disk.
+* Open the project (`TreeGridColumnCustomization.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-   `TreeGridColumnCustomization.csproj`
+**Visual Studio Code**:
 
-3. Restore all NuGet packages.
-4. Build the project.
-5. Run the application using **Ctrl+F5**.
-
-**Visual Studio Code**
-
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the repository root.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `TreeGridColumnCustomization.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd column-customization-in-blazor-treegrid
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## References
+
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/tree-grid/column
+
+**Online examples**:
+
+* https://blazor.syncfusion.com/demos/tree-grid/column-template?theme=fluent2
+* https://blazor.syncfusion.com/demos/tree-grid/header-template?theme=fluent2
+
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Official documentation for this feature: https://help.syncfusion.com/grid-sdk/blazor/tree-grid/column
 
 ## License
 
